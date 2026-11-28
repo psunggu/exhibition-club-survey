@@ -1808,7 +1808,7 @@
    "count": 1,
    "box": {
     "w": 375,
-    "h": 7151
+    "h": 7160
    },
    "style": {
     "color": "rgb(31, 30, 27)",
@@ -1992,7 +1992,7 @@
    "count": 1,
    "box": {
     "w": 309,
-    "h": 284
+    "h": 188
    },
    "style": {
     "color": "rgb(88, 73, 31)",
@@ -2699,7 +2699,7 @@
   },
   "#문서": {
    "scrollWidth": 375,
-   "textLength": 2619,
+   "textLength": 2645,
    "cardCount": 0,
    "chipCount": 18
   }
@@ -2709,7 +2709,7 @@
    "count": 1,
    "box": {
     "w": 1280,
-    "h": 6584
+    "h": 6594
    },
    "style": {
     "color": "rgb(31, 30, 27)",
@@ -2893,7 +2893,7 @@
    "count": 1,
    "box": {
     "w": 486,
-    "h": 198
+    "h": 145
    },
    "style": {
     "color": "rgb(88, 73, 31)",
@@ -3600,7 +3600,7 @@
   },
   "#문서": {
    "scrollWidth": 1280,
-   "textLength": 2619,
+   "textLength": 2645,
    "cardCount": 0,
    "chipCount": 18
   }
