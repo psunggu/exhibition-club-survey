@@ -6,7 +6,7 @@
    "count": 1,
    "box": {
     "w": 375,
-    "h": 13182
+    "h": 13118
    },
    "style": {
     "color": "rgb(31, 30, 27)",
@@ -38,7 +38,7 @@
    "count": 1,
    "box": {
     "w": 375,
-    "h": 13130
+    "h": 13066
    },
    "style": {
     "color": "rgb(31, 30, 27)",
@@ -897,7 +897,7 @@
   },
   "#문서": {
    "scrollWidth": 375,
-   "textLength": 6103,
+   "textLength": 6066,
    "cardCount": 37,
    "chipCount": 0
   }
@@ -1798,7 +1798,7 @@
   },
   "#문서": {
    "scrollWidth": 1280,
-   "textLength": 6103,
+   "textLength": 6066,
    "cardCount": 37,
    "chipCount": 0
   }
@@ -1808,7 +1808,7 @@
    "count": 1,
    "box": {
     "w": 375,
-    "h": 7226
+    "h": 6974
    },
    "style": {
     "color": "rgb(31, 30, 27)",
@@ -1960,7 +1960,7 @@
    "count": 1,
    "box": {
     "w": 309,
-    "h": 140
+    "h": 172
    },
    "style": {
     "color": "rgb(85, 83, 75)",
@@ -1988,38 +1988,7 @@
     "minWidth": "0px"
    }
   },
-  ".digest-open-questions": {
-   "count": 1,
-   "box": {
-    "w": 309,
-    "h": 49
-   },
-   "style": {
-    "color": "rgb(88, 73, 31)",
-    "backgroundColor": "rgb(255, 248, 229)",
-    "borderTopColor": "rgb(229, 199, 120)",
-    "borderTopWidth": "1px",
-    "borderRadius": "12px",
-    "fontSize": "13px",
-    "fontWeight": "400",
-    "lineHeight": "21.5px",
-    "letterSpacing": "normal",
-    "fontFamily": "Pretendard, -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", \"Segoe UI\", sans-serif",
-    "paddingTop": "13px",
-    "paddingRight": "14px",
-    "paddingBottom": "13px",
-    "paddingLeft": "32px",
-    "marginTop": "14px",
-    "marginBottom": "16px",
-    "display": "block",
-    "flexDirection": "row",
-    "gap": "normal",
-    "textAlign": "start",
-    "boxShadow": "none",
-    "opacity": "1",
-    "minWidth": "0px"
-   }
-  },
+  ".digest-open-questions": null,
   ".sec": {
    "count": 5,
    "box": {
@@ -2699,7 +2668,7 @@
   },
   "#문서": {
    "scrollWidth": 375,
-   "textLength": 2678,
+   "textLength": 2518,
    "cardCount": 0,
    "chipCount": 18
   }
@@ -2709,7 +2678,7 @@
    "count": 1,
    "box": {
     "w": 1280,
-    "h": 6594
+    "h": 6432
    },
    "style": {
     "color": "rgb(31, 30, 27)",
@@ -2861,7 +2830,7 @@
    "count": 1,
    "box": {
     "w": 486,
-    "h": 119
+    "h": 129
    },
    "style": {
     "color": "rgb(85, 83, 75)",
@@ -2889,38 +2858,7 @@
     "minWidth": "0px"
    }
   },
-  ".digest-open-questions": {
-   "count": 1,
-   "box": {
-    "w": 486,
-    "h": 49
-   },
-   "style": {
-    "color": "rgb(88, 73, 31)",
-    "backgroundColor": "rgb(255, 248, 229)",
-    "borderTopColor": "rgb(229, 199, 120)",
-    "borderTopWidth": "1px",
-    "borderRadius": "12px",
-    "fontSize": "13px",
-    "fontWeight": "400",
-    "lineHeight": "21.5px",
-    "letterSpacing": "normal",
-    "fontFamily": "Pretendard, -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", \"Segoe UI\", sans-serif",
-    "paddingTop": "13px",
-    "paddingRight": "14px",
-    "paddingBottom": "13px",
-    "paddingLeft": "32px",
-    "marginTop": "14px",
-    "marginBottom": "16px",
-    "display": "block",
-    "flexDirection": "row",
-    "gap": "normal",
-    "textAlign": "start",
-    "boxShadow": "none",
-    "opacity": "1",
-    "minWidth": "0px"
-   }
-  },
+  ".digest-open-questions": null,
   ".sec": {
    "count": 5,
    "box": {
@@ -3600,7 +3538,7 @@
   },
   "#문서": {
    "scrollWidth": 1280,
-   "textLength": 2678,
+   "textLength": 2518,
    "cardCount": 0,
    "chipCount": 18
   }
